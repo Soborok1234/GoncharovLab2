@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.goncharovlab2.controller.GameController">
+
+    <Pane fx:id="gamePane" prefWidth="800" prefHeight="600" style="-fx-background-color: linear-gradient(to bottom, #87CEEB, #4CAF50);">
+        <Circle fx:id="ball" radius="30" fill="red" stroke="gold" strokeWidth="2"
+                onMouseClicked="#handleBallClick" pickOnBounds="true"/>
+    </Pane>
+
+    <Label fx:id="scoreLabel" layoutX="15" layoutY="15" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white; -fx-background-color: rgba(0,0,0,0.5); -fx-padding: 5 10; -fx-background-radius: 5;" />
+
+    <Label fx:id="statusLabel" layoutX="15" layoutY="55" style="-fx-font-size: 14px; -fx-text-fill: yellow; -fx-background-color: rgba(0,0,0,0.5); -fx-padding: 5 10; -fx-background-radius: 5;" />
+
+</AnchorPane>
